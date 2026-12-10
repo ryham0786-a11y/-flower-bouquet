@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>باقة ورد</title>
+
+<style>
+body {
+  background: linear-gradient(135deg, #ffe4ec, #fff0f5);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+h1 {
+  color: #d6336c;
+}
+
+.bouquet {
+  font-size: 75px;
+  animation: move 2s infinite ease-in-out;
+}
+
+@keyframes move {
+  0%, 100% { transform: rotate(-5deg) scale(1); }
+  50% { transform: rotate(5deg) scale(1.1); }
+}
+
+p {
+  color: #b03060;
+  font-size: 22px;
+}
+
+.heart {
+  font-size: 30px;
+  animation: float 2s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-20px); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>إلى أجمل شخص 💗</h1>
+
+<div class="bouquet">💐</div>
+
+<p>هذه الباقة لك بكل حب</p>
+
+<div class="heart">💕 🌸 💕</div>
+
+</body>
+</html>
